@@ -1,0 +1,9 @@
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/AiGatewayApplication.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/client/OllamaClient.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/config/WebClientConfig.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/controller/ChatController.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/controller/GlobalExceptionHandler.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/model/ChatRequest.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/model/ChatResponse.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/model/OllamaRequest.java
+/Users/yaelgarciam/Documents/Escuela/6 sem/ai-gateway/src/main/java/com/lab/ai_gateway/service/ChatService.java
